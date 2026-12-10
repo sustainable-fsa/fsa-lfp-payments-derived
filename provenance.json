@@ -7,16 +7,16 @@
       "name": "fsa-lfp-eligibility-derived",
       "url": "https://data.sustainable-fsa.com/fsa-lfp-eligibility-derived/fsa-lfp-eligibility-derived.parquet",
       "status": 200,
-      "etag": "\"c678c0e498440f38fb0df5780ef0bf18\"",
-      "last_modified": "Thu, 03 Dec 2026 15:21:05 GMT",
+      "etag": "\"6db1f3bacc4ec0fdb9a2dd51d4917095\"",
+      "last_modified": "Thu, 10 Dec 2026 15:17:16 GMT",
       "rows": 375292
     },
     {
       "name": "fsa-lfp-eligibility-derived/_manifest.txt",
       "url": "https://data.sustainable-fsa.com/fsa-lfp-eligibility-derived/_manifest.txt",
       "status": 200,
-      "etag": "\"da3f949cc4f6aed42cfead3a0ae6ba75\"",
-      "last_modified": "Thu, 03 Dec 2026 15:21:14 GMT"
+      "etag": "\"3abedf87aa9f81cfb71585b072e10c4d\"",
+      "last_modified": "Thu, 10 Dec 2026 15:17:34 GMT"
     },
     {
       "name": "fsa-lfp-eligibility",
